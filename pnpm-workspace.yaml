@@ -5,3 +5,10 @@ minimumReleaseAgeExclude:
   - '@cloudflare/unenv-preset@2.16.2'
   - miniflare@5.20260921.0-alpha
   - wrangler@4.136.1
+overrides:
+  # VitePress 1 still resolves to Vite 5 without an override.
+  vite: 6.4.6
+  source-map-js: 1.2.2
+  'miniflare>undici': 7.30.1
+  'miniflare>sharp': 0.35.5
+  'miniflare>ws': 8.23.1
